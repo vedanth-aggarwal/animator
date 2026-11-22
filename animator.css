@@ -234,3 +234,14 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   height: min(100cqw, 100cqh);
 }
 
+
+/* Extension: the canvas takes clicks and drags as the `mouse` input. */
+.canvas {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.mouse-readout {
+  min-width: 9em;
+  font-variant-numeric: tabular-nums;
+}
